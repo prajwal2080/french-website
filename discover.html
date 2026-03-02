@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discover - AIRLENS</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="discover.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <a href="index.html">AIRLENS</a>
+                </div>
+                
+                <ul class="nav-menu">
+                    <li><a href="discover.html" class="active">Discover</a></li>
+                    <li><a href="index.html#blog">Blog</a></li>
+                    <li><a href="index.html#about">About ME</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                    <li><a href="index.html#makeup">Makeup</a></li>
+                    <li><a href="index.html#fashion">Fashion</a></li>
+                    <li><a href="index.html#team">Team</a></li>
+                    <li><a href="index.html#products">Products</a></li>
+                    <li><a href="index.html#news">News</a></li>
+                </ul>
+                
+                <div class="nav-right">
+                    <div class="contact-info">
+                        <a href="tel:+12200023456" class="phone">(+122) 00023456</a>
+                        <a href="mailto:info@airlens.com" class="email-icon">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                    <button class="hamburger" id="hamburger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Discover Hero Banner -->
+    <section class="discover-hero">
+        <div class="discover-hero-overlay"></div>
+        <div class="discover-hero-content">
+            <h1 class="discover-hero-title">Discover Your Style</h1>
+            <p class="discover-hero-subtitle">Explore the latest trends, collections, and inspiration</p>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Trending Now Section -->
+    <section class="discover-trending">
+        <div class="container">
+            <div class="section-header">
+                <h2>Trending Now</h2>
+                <p>The most popular content this week</p>
+            </div>
+            <div class="trending-grid">
+                <div class="trending-card">
+                    <div class="trending-image">
+                        <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Summer Fashion">
+                        <div class="trending-overlay">
+                            <span class="trending-badge"><i class="fas fa-fire"></i> Hot</span>
+                        </div>
+                    </div>
+                    <div class="trending-content">
+                        <span class="trending-category">Fashion</span>
+                        <h3>Summer Collection 2026</h3>
+                        <p>The hottest looks for this season</p>
+                        <a href="index.html#fashion" class="trending-link">Explore <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="trending-card">
+                    <div class="trending-image">
+                        <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Beauty Tips">
+                        <div class="trending-overlay">
+                            <span class="trending-badge"><i class="fas fa-star"></i> Popular</span>
+                        </div>
+                    </div>
+                    <div class="trending-content">
+                        <span class="trending-category">Makeup</span>
+                        <h3>Flawless Skin Routine</h3>
+                        <p>Beauty secrets revealed</p>
+                        <a href="index.html#makeup" class="trending-link">Explore <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="trending-card">
+                    <div class="trending-image">
+                        <img src="https://images.unsplash.com/photo-1539533113208-f6df8cc8b543?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Street Style">
+                        <div class="trending-overlay">
+                            <span class="trending-badge"><i class="fas fa-bolt"></i> Trending</span>
+                        </div>
+                    </div>
+                    <div class="trending-content">
+                        <span class="trending-category">Lifestyle</span>
+                        <h3>Street Style Inspiration</h3>
+                        <p>Urban fashion at its finest</p>
+                        <a href="index.html#blog" class="trending-link">Explore <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="trending-card">
+                    <div class="trending-image">
+                        <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Accessories">
+                        <div class="trending-overlay">
+                            <span class="trending-badge"><i class="fas fa-heart"></i> Loved</span>
+                        </div>
+                    </div>
+                    <div class="trending-content">
+                        <span class="trending-category">Products</span>
+                        <h3>Must-Have Accessories</h3>
+                        <p>Complete your look</p>
+                        <a href="index.html#products" class="trending-link">Explore <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="trending-card">
+                    <div class="trending-image">
+                        <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Editorial">
+                        <div class="trending-overlay">
+                            <span class="trending-badge"><i class="fas fa-crown"></i> Featured</span>
+                        </div>
+                    </div>
+                    <div class="trending-content">
+                        <span class="trending-category">Editorial</span>
+                        <h3>Vogue Exclusive</h3>
+                        <p>Behind the scenes</p>
+                        <a href="index.html#blog" class="trending-link">Explore <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="trending-card">
+                    <div class="trending-image">
+                        <img src="https://images.unsplash.com/photo-1492106087820-71f1a00d2b11?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Night Out">
+                        <div class="trending-overlay">
+                            <span class="trending-badge"><i class="fas fa-sparkles"></i> New</span>
+                        </div>
+                    </div>
+                    <div class="trending-content">
+                        <span class="trending-category">Fashion</span>
+                        <h3>Evening Elegance</h3>
+                        <p>Perfect for any occasion</p>
+                        <a href="index.html#fashion" class="trending-link">Explore <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Showcase Section -->
+    <section class="discover-categories">
+        <div class="container">
+            <div class="section-header">
+                <h2>Explore By Category</h2>
+                <p>Find what inspires you</p>
+            </div>
+            <div class="categories-grid">
+                <a href="index.html#fashion" class="category-tile">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Fashion">
+                    </div>
+                    <div class="category-overlay">
+                        <i class="fas fa-tshirt"></i>
+                        <h3>Fashion</h3>
+                        <span>125 Articles</span>
+                    </div>
+                </a>
+
+                <a href="index.html#makeup" class="category-tile">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Makeup">
+                    </div>
+                    <div class="category-overlay">
+                        <i class="fas fa-paint-brush"></i>
+                        <h3>Makeup</h3>
+                        <span>98 Articles</span>
+                    </div>
+                </a>
+
+                <a href="index.html#blog" class="category-tile">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1512850183-6d7990f42385?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Lifestyle">
+                    </div>
+                    <div class="category-overlay">
+                        <i class="fas fa-heart"></i>
+                        <h3>Lifestyle</h3>
+                        <span>87 Articles</span>
+                    </div>
+                </a>
+
+                <a href="index.html#products" class="category-tile">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1591561954557-26941169b49e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Products">
+                    </div>
+                    <div class="category-overlay">
+                        <i class="fas fa-shopping-bag"></i>
+                        <h3>Products</h3>
+                        <span>156 Items</span>
+                    </div>
+                </a>
+
+                <a href="index.html#team" class="category-tile">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Team Stories">
+                    </div>
+                    <div class="category-overlay">
+                        <i class="fas fa-users"></i>
+                        <h3>Team Stories</h3>
+                        <span>42 Stories</span>
+                    </div>
+                </a>
+
+                <a href="index.html#news" class="category-tile">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="News">
+                    </div>
+                    <div class="category-overlay">
+                        <i class="fas fa-newspaper"></i>
+                        <h3>News</h3>
+                        <span>73 Updates</span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Curated Collections Section -->
+    <section class="discover-collections">
+        <div class="container">
+            <div class="section-header">
+                <h2>Curated Collections</h2>
+                <p>Handpicked selections just for you</p>
+            </div>
+            <div class="collections-grid">
+                <div class="collection-card collection-large">
+                    <div class="collection-image">
+                        <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Spring Essentials">
+                    </div>
+                    <div class="collection-content">
+                        <span class="collection-tag">New Collection</span>
+                        <h3>Spring Essentials</h3>
+                        <p>Fresh styles for the new season</p>
+                        <a href="index.html#fashion" class="btn-collection">Explore Collection <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="collection-card">
+                    <div class="collection-image">
+                        <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Beauty Must-Haves">
+                    </div>
+                    <div class="collection-content">
+                        <span class="collection-tag">Trending</span>
+                        <h3>Beauty Must-Haves</h3>
+                        <p>Products you'll love</p>
+                        <a href="index.html#makeup" class="btn-collection">View More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="collection-card">
+                    <div class="collection-image">
+                        <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Editor's Picks">
+                    </div>
+                    <div class="collection-content">
+                        <span class="collection-tag">Editor's Choice</span>
+                        <h3>Editor's Picks</h3>
+                        <p>Our favorite finds</p>
+                        <a href="index.html#products" class="btn-collection">See Selection <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Explore by Tag Section -->
+    <section class="discover-tags">
+        <div class="container">
+            <div class="section-header">
+                <h2>Explore By Tag</h2>
+                <p>Discover content through popular topics</p>
+            </div>
+            <div class="tags-cloud">
+                <a href="#" class="tag-pill">#StreetStyle</a>
+                <a href="#" class="tag-pill">#SummerVibes</a>
+                <a href="#" class="tag-pill">#BeautyTips</a>
+                <a href="#" class="tag-pill">#Minimalist</a>
+                <a href="#" class="tag-pill">#Vintage</a>
+                <a href="#" class="tag-pill">#Sustainable</a>
+                <a href="#" class="tag-pill">#LuxuryStyle</a>
+                <a href="#" class="tag-pill">#Casual</a>
+                <a href="#" class="tag-pill">#Evening</a>
+                <a href="#" class="tag-pill">#Boho</a>
+                <a href="#" class="tag-pill">#MakeupTutorial</a>
+                <a href="#" class="tag-pill">#FashionWeek</a>
+                <a href="#" class="tag-pill">#Accessories</a>
+                <a href="#" class="tag-pill">#Editorial</a>
+                <a href="#" class="tag-pill">#Seasonal</a>
+                <a href="#" class="tag-pill">#TrendAlert</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Feed Section -->
+    <section class="discover-social">
+        <div class="container">
+            <div class="section-header">
+                <h2>Follow Our Journey</h2>
+                <p>Stay connected with us on Instagram</p>
+            </div>
+            <div class="social-feed-grid">
+                <div class="social-item">
+                    <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Instagram Post">
+                    <div class="social-overlay">
+                        <i class="fab fa-instagram"></i>
+                        <div class="social-stats">
+                            <span><i class="fas fa-heart"></i> 2.5k</span>
+                            <span><i class="fas fa-comment"></i> 134</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="social-item">
+                    <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Instagram Post">
+                    <div class="social-overlay">
+                        <i class="fab fa-instagram"></i>
+                        <div class="social-stats">
+                            <span><i class="fas fa-heart"></i> 3.2k</span>
+                            <span><i class="fas fa-comment"></i> 89</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="social-item">
+                    <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Instagram Post">
+                    <div class="social-overlay">
+                        <i class="fab fa-instagram"></i>
+                        <div class="social-stats">
+                            <span><i class="fas fa-heart"></i> 4.1k</span>
+                            <span><i class="fas fa-comment"></i> 256</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="social-item">
+                    <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Instagram Post">
+                    <div class="social-overlay">
+                        <i class="fab fa-instagram"></i>
+                        <div class="social-stats">
+                            <span><i class="fas fa-heart"></i> 1.8k</span>
+                            <span><i class="fas fa-comment"></i> 67</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="social-item">
+                    <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Instagram Post">
+                    <div class="social-overlay">
+                        <i class="fab fa-instagram"></i>
+                        <div class="social-stats">
+                            <span><i class="fas fa-heart"></i> 2.9k</span>
+                            <span><i class="fas fa-comment"></i> 143</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="social-item">
+                    <img src="https://images.unsplash.com/photo-1492106087820-71f1a00d2b11?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Instagram Post">
+                    <div class="social-overlay">
+                        <i class="fab fa-instagram"></i>
+                        <div class="social-stats">
+                            <span><i class="fas fa-heart"></i> 3.7k</span>
+                            <span><i class="fas fa-comment"></i> 198</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="social-cta">
+                <a href="https://www.instagram.com/byadfame?igsh=MWliamd0bWxjY3RuOA==" target="_blank" class="btn-instagram">
+                    <i class="fab fa-instagram"></i> Follow @AIRLENS
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter CTA Section -->
+    <section class="discover-newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <i class="fas fa-envelope-open newsletter-icon"></i>
+                <h2>Stay Updated with Latest Trends</h2>
+                <p>Subscribe to our newsletter and never miss out on new collections, style tips, and exclusive offers</p>
+                <form class="newsletter-form" id="discoverNewsletterForm">
+                    <input type="email" placeholder="Enter your email address" required>
+                    <button type="submit">Subscribe Now</button>
+                </form>
+                <p class="newsletter-note">Join over 10,000 fashion enthusiasts</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-subscribe">
+                        <h3>IF YOU LIKE OUR WORK, PLEASE SUBSCRIBE IT'S ALL ABOUT FASHION HERE.</h3>
+                        <form class="subscribe-form">
+                            <input type="email" placeholder="Subscribe" required>
+                            <button type="submit"><i class="fas fa-arrow-right"></i></button>
+                        </form>
+                    </div>
+                    
+                    <div class="footer-social">
+                        <h4>FOLLOW US</h4>
+                        <ul>
+                            <li><a href="https://www.facebook.com/share/1ZRuU6GzZb/?mibextid=wwXIfr" target="_blank">Facebook</a></li>
+                            <li><a href="https://www.instagram.com/byadfame?igsh=MWliamd0bWxjY3RuOA==" target="_blank">Instagram</a></li>
+                            <li><a href="https://www.behance.net/airlens" target="_blank">Behance</a></li>
+                            <li><a href="https://www.pinterest.com/airlens" target="_blank">Pinterest</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-contact-info">
+                        <h4>CONTACT</h4>
+                        <ul>
+                            <li>+020 9838 3903</li>
+                            <li>eona@qodeinteractive.com</li>
+                            <li>qodeinteractive.com</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <button class="scroll-to-top" id="scrollTop">
+            <i class="fas fa-chevron-up"></i>
+        </button>
+        
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-bottom-content">
+                    <div class="footer-logo">EONA</div>
+                    <nav class="footer-nav">
+                        <a href="index.html">HOME</a>
+                        <a href="index.html#about">ABOUT US</a>
+                        <a href="index.html#team">PORTFOLIO</a>
+                        <a href="index.html#blog">BLOG</a>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="discover.js"></script>
+</body>
+</html>
